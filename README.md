@@ -1,0 +1,2 @@
+# linuxc
+learn linux c
